@@ -1,0 +1,122 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.7265763195435095,
+        "y": 3.316904422253923
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.495786845859298,
+        "y": 2.8168605626048
+      },
+      "isLocked": false,
+      "linkedName": "CS-Bumped-Neutral"
+    },
+    {
+      "anchor": {
+        "x": 6.933,
+        "y": 2.502
+      },
+      "prevControl": {
+        "x": 7.279184210526316,
+        "y": 2.646243421052632
+      },
+      "nextControl": {
+        "x": 6.517412071995906,
+        "y": 2.3288383633316267
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.133352353780314,
+        "y": 2.320627674750357
+      },
+      "prevControl": {
+        "x": 3.540746692828376,
+        "y": 2.542842768776572
+      },
+      "nextControl": {
+        "x": 2.9138784605517176,
+        "y": 2.200914642080214
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.366248216833095,
+        "y": 2.669971469329529
+      },
+      "prevControl": {
+        "x": 3.232190054293123,
+        "y": 2.4589539130542124
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Lower Firing Location"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.25,
+      "rotationDegrees": 45.0
+    },
+    {
+      "waypointRelativePos": 2.1,
+      "rotationDegrees": 44.651991353587086
+    }
+  ],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 0.412926391382405,
+      "maxWaypointRelativePos": 1.9335727109515246,
+      "constraints": {
+        "maxVelocity": 3.7,
+        "maxAcceleration": 50.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    },
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 1.9627118644067847,
+      "maxWaypointRelativePos": 3.0,
+      "constraints": {
+        "maxVelocity": 0.8,
+        "maxAcceleration": 4.0,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 720.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 1.25,
+    "maxAcceleration": 4.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 48.132465198568056
+  },
+  "reversed": false,
+  "folder": "AC",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 89.10482628978893
+  },
+  "useDefaultConstraints": false
+}

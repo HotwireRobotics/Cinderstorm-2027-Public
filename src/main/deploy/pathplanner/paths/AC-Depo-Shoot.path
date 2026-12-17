@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 0.696,
+        "y": 5.296519258202568
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.7359771754636224,
+        "y": 6.111654778887304
+      },
+      "isLocked": false,
+      "linkedName": "AC-Depo-Collection-End"
+    },
+    {
+      "anchor": {
+        "x": 2.8831663685152056,
+        "y": 4.015767543859649
+      },
+      "prevControl": {
+        "x": 2.0594436519258195,
+        "y": 4.028530670470756
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Backup Centre"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "AC",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -140.98577551019372
+  },
+  "useDefaultConstraints": true
+}

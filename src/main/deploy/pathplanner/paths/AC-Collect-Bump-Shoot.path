@@ -1,0 +1,95 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.674821683309556,
+        "y": 4.662524964336662
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 7.847913788572715,
+        "y": 4.989476718722628
+      },
+      "isLocked": false,
+      "linkedName": "AC-Collect-End"
+    },
+    {
+      "anchor": {
+        "x": 6.30828947368421,
+        "y": 5.44858552631579
+      },
+      "prevControl": {
+        "x": 6.894879385964913,
+        "y": 5.381271929824561
+      },
+      "nextControl": {
+        "x": 5.438131134458457,
+        "y": 5.548439761964647
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 4.582482168330956,
+        "y": 5.44858552631579
+      },
+      "prevControl": {
+        "x": 5.0056720372080115,
+        "y": 5.431100992086246
+      },
+      "nextControl": {
+        "x": 2.9392724679029953,
+        "y": 5.516476462196862
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.120413694721825,
+        "y": 5.7364336661911555
+      },
+      "prevControl": {
+        "x": 2.020627674750356,
+        "y": 6.706833095577747
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "AC-Collect-Bump-Shoot-End"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.2264150943396226,
+      "rotationDegrees": 45.0
+    },
+    {
+      "waypointRelativePos": 2.7249466950959333,
+      "rotationDegrees": 45.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 5.0,
+    "maxAcceleration": 50.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -48.905699137072126
+  },
+  "reversed": false,
+  "folder": "AC",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -88.91907581333932
+  },
+  "useDefaultConstraints": false
+}

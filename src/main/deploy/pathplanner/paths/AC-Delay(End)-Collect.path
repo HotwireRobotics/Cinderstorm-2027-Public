@@ -1,0 +1,59 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.683234649122808,
+        "y": 5.381271929824561
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 8.02416547788873,
+        "y": 8.337104136947218
+      },
+      "isLocked": false,
+      "linkedName": "AC-Bump-Dash-End"
+    },
+    {
+      "anchor": {
+        "x": 7.674821683309556,
+        "y": 4.662524964336662
+      },
+      "prevControl": {
+        "x": 7.742135279800784,
+        "y": 5.085638999424382
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "AC-Collect-End"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.09748427672955984,
+      "rotationDegrees": -90.0
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -88.91907581333932
+  },
+  "reversed": false,
+  "folder": "AC",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

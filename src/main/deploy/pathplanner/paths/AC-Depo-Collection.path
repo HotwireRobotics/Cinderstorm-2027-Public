@@ -1,0 +1,75 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.120413694721825,
+        "y": 5.7364336661911555
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.0853209700427953,
+        "y": 6.422182596291013
+      },
+      "isLocked": false,
+      "linkedName": "AC-Collect-Bump-Shoot-End"
+    },
+    {
+      "anchor": {
+        "x": 0.696,
+        "y": 7.160274122807017
+      },
+      "prevControl": {
+        "x": 0.7783319955201231,
+        "y": 7.396328020283154
+      },
+      "nextControl": {
+        "x": 0.6136680044798761,
+        "y": 6.924220225330878
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 0.696,
+        "y": 5.296519258202568
+      },
+      "prevControl": {
+        "x": 0.6960000000000001,
+        "y": 7.2293811003078305
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "AC-Depo-Collection-End"
+    }
+  ],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 1.427672955974841,
+      "rotationDegrees": -129.44479806783468
+    }
+  ],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -140.98577551019372
+  },
+  "reversed": false,
+  "folder": "AC",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -48.905699137072126
+  },
+  "useDefaultConstraints": true
+}
